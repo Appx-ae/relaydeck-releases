@@ -36,15 +36,15 @@ Get the latest official installer from **[appx.ae/apps/relaydeck](https://www.ap
 ## Highlights
 
 - **100% Isolated Local Sessions:** Run multiple WhatsApp, Telegram, Messenger, Instagram, Slack, Discord, and custom web accounts simultaneously with zero cookie cross-talk.
-- **Side-by-Side Split View (`Cmd/Ctrl + \`):** View two accounts at once with a draggable split divider, double-click `50/50` snap, and per-workspace split memory.
-- **Screen-Share Privacy Shield (`Cmd/Ctrl + Shift + B`):** Instantly blur chats and mask notifications with one global shortcut.
-- **Work-Hours Focus Schedules & DND:** Auto-mute and sleep business workspaces outside work hours.
-- **Power Tools:** Command Palette (`Cmd/Ctrl + K`), Quick-Reply Snippets (`Cmd/Ctrl + ;`), WhatsApp Direct Chat (`Cmd/Ctrl + Shift + N`), Touch ID / Master PIN Lock (`Cmd/Ctrl + L`), Unified Activity Feed (`Cmd/Ctrl + Shift + U`), Native Find in Page (`Cmd/Ctrl + F`), Live RAM Monitor, and Per-Account Proxies.
+- **Side-by-Side Split View (`Cmd/Ctrl + \`) & Pop-Out Mini Windows:** View two accounts at once with a draggable split divider, `50/50` snap, and per-workspace split memory, or detach any live chat into a floating always-on-top mini window with zero reload.
+- **Unread Triage & Follow-Up Reminders (`Cmd/Ctrl + Shift + R`):** Filter across all workspaces to clear unread chats down to Inbox Zero, and schedule native follow-up reminders with quick presets and snooze banners.
+- **Privacy Shield (`Cmd/Ctrl + Shift + B`) & Stealth Boss-Key (`Cmd/Ctrl + Shift + H`):** Blur chats during screen shares or instantly swap all chats and mini windows into a silent focus screen with Touch ID/PIN restore.
+- **Smart Productivity Suite:** Quick-Reply Snippets with custom `{{variable}}` fill-ins (`Cmd/Ctrl + ;`), Auto-Sorted Downloads (`Workspace/Account/YYYY-MM`), Universal Obsidian Dark Mode, Work-Hours Focus Schedules, Command Palette (`Cmd/Ctrl + K`), WhatsApp Direct Chat (`Cmd/Ctrl + Shift + N`), Unified Activity Feed (`Cmd/Ctrl + Shift + U`), Native Find in Page (`Cmd/Ctrl + F`), Live RAM Monitor, and Per-Account Proxies.
 
 ## Free vs Pro
 
-- **Free:** Up to 2 isolated accounts, Side-by-Side Split View, Privacy Shield, Do Not Disturb, Custom Sounds, Multilingual Spellcheck, Find in Page, Download Manager, Live RAM Monitor, Compact Sidebar, 4 Glass Accents, and Automatic Updates.
-- **RelayDeck Pro ($49/yr or $119 Lifetime) & Appx All-Access Pass ($9/mo or $79/yr across all Appx apps):** Unlimited accounts, Work-Hours Focus Schedules, Quick-Reply Snippets, WhatsApp Direct Chat, Touch ID & PIN Lock, Per-Account Proxies, Unified Activity Feed, and Backup/Transfer. Get a license at **[appx.ae/pricing](https://www.appx.ae/pricing)**.
+- **Free:** Up to 2 isolated accounts, Side-by-Side Split View, Unread Triage Mode, Universal Obsidian Dark Mode, Privacy Shield, Do Not Disturb, Custom Sounds, Multilingual Spellcheck, Find in Page, Download Manager, Live RAM Monitor, Compact Sidebar, 4 Glass Accents, and Automatic Updates.
+- **RelayDeck Pro ($49/yr or $119 Lifetime) & Appx All-Access Pass ($9/mo or $79/yr across all Appx apps):** Unlimited accounts, Follow-Up Reminders, Auto-Sorted Downloads, Pop-Out Floating Mini Windows, Panic / Stealth Boss-Key, Smart Fill-In Snippet Variables, Work-Hours Focus Schedules, WhatsApp Direct Chat, Touch ID & PIN Lock, Per-Account Proxies, Unified Activity Feed, and Backup/Transfer. Get a license at **[appx.ae/pricing](https://www.appx.ae/pricing)**.
 
 ## Verify Your Download
 
