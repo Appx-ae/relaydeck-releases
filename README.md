@@ -30,7 +30,7 @@ Get the latest official installer from **[appx.ae/apps/relaydeck](https://www.ap
 
 ## First-Time Install
 
-- **macOS:** Open the `.dmg` and drag **RelayDeck** into **Applications**. On first launch, if macOS says it could not verify the developer, open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**. *(Only needed once; all future updates install automatically inside the app.)*
+- **macOS:** Open the `.dmg` and drag **RelayDeck** into **Applications**. Official macOS builds are **Apple Developer ID signed and notarized**, so RelayDeck opens cleanly on macOS with zero Gatekeeper warnings and updates automatically inside the app.
 - **Windows:** Run the `.exe` installer. If Windows SmartScreen appears, click **More info → Run anyway**. *(Only needed once; future updates install automatically.)*
 
 ## Highlights
