@@ -4,10 +4,10 @@
 
 **Run Personal and Business WhatsApp, Telegram, Slack, Discord, and Web Apps side by side in isolated local containers — built for speed and privacy on Mac & Windows.**
 
-[![Latest Release](https://img.shields.io/github/v/release/walidriachy/relaydeck-releases?label=download&color=ea580c)](https://github.com/walidriachy/relaydeck-releases/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/Appx-ae/relaydeck-releases?label=download&color=ea580c)](https://github.com/Appx-ae/relaydeck-releases/releases/latest)
 [![License](https://img.shields.io/badge/license-Proprietary%20%C2%B7%20All%20Rights%20Reserved-334155)](./LICENSE)
-[![macOS](https://img.shields.io/badge/Mac-Apple%20Silicon%20%26%20Intel-111827?logo=apple&logoColor=white)](https://github.com/walidriachy/relaydeck-releases/releases/latest)
-[![Windows](https://img.shields.io/badge/PC-Windows%2010%2F11%2064--bit-2563eb)](https://github.com/walidriachy/relaydeck-releases/releases/latest)
+[![macOS](https://img.shields.io/badge/Mac-Apple%20Silicon%20%26%20Intel-111827?logo=apple&logoColor=white)](https://github.com/Appx-ae/relaydeck-releases/releases/latest)
+[![Windows](https://img.shields.io/badge/PC-Windows%2010%2F11%2064--bit-2563eb)](https://github.com/Appx-ae/relaydeck-releases/releases/latest)
 [![Appx](https://img.shields.io/badge/store-appx.ae-0284c7)](https://www.appx.ae/apps/relaydeck)
 
 [**Download**](#download) · [**First-Time Install**](#first-time-install) · [**Features**](#highlights) · [**Free vs Pro**](#free-vs-pro) · [**Verify Checksum**](#verify-your-download) · [**Security**](./SECURITY.md) · [**Official Site**](https://www.appx.ae/apps/relaydeck)
@@ -18,7 +18,7 @@
 
 ## Download
 
-Get the latest official installer from **[appx.ae/apps/relaydeck](https://www.appx.ae/apps/relaydeck)** or the **[Latest Release](https://github.com/walidriachy/relaydeck-releases/releases/latest)**:
+Get the latest official installer from **[appx.ae/apps/relaydeck](https://www.appx.ae/apps/relaydeck)** or the **[Latest Release](https://github.com/Appx-ae/relaydeck-releases/releases/latest)**:
 
 | Platform | File to Download |
 |---|---|
